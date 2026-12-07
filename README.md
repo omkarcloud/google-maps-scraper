@@ -143,6 +143,16 @@ Stick with the default **Detailed** strategy. It finds the most businesses and i
 
 ![Filters for Faster Runs: quick picks, Category In and Suggest with AI](https://raw.githubusercontent.com/omkarcloud/google-maps-scraper/master/screenshots/filters-for-faster-runs.png)
 
+## 🌐 Can I use it on RapidAPI or Apify?
+
+Yes, it is on both. Pick the one you already work with:
+
+- **RapidAPI:** call it as an API with your RapidAPI key. 👉 [Google Maps Scraper API on RapidAPI](https://rapidapi.com/OmkarCloud/api/google-scraper)
+- **Apify:** run it in the cloud, **100% free**. We charge $0 per result; you pay only Apify's own platform usage.
+  - 👉 [Google Maps Scraper](https://apify.com/omkar-cloud/google-maps-scraper): businesses from any search
+  - 👉 [Google Maps Reviews Scraper](https://apify.com/omkar-cloud/google-maps-reviews-scraper): the reviews of any place
+  - 👉 [Google Maps Email Extractor](https://apify.com/omkar-cloud/google-maps-email-extractor): businesses with their emails, phones and social profiles
+
 
 ## 💰 Pricing
 
