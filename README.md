@@ -143,6 +143,10 @@ Stick with the default **Detailed** strategy. It finds the most businesses and i
 
 ![Filters for Faster Runs: quick picks, Category In and Suggest with AI](https://raw.githubusercontent.com/omkarcloud/google-maps-scraper/master/screenshots/filters-for-faster-runs.png)
 
+## 🌐 Can I use it on RapidAPI?
+
+Yes. Call it as an API with your RapidAPI key. 👉 [Google Maps Scraper API on RapidAPI](https://rapidapi.com/OmkarCloud/api/google-scraper)
+
 
 ## 💰 Pricing
 
